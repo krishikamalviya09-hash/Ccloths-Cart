@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-gray-900 font-sans;
+  }
+}
+
+.glassmorphism {
+  @apply bg-white bg-opacity-10 backdrop-blur-md border border-white border-opacity-20 rounded-2xl;
+}
